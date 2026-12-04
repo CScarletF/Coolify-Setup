@@ -1,0 +1,6 @@
+# Real configuration and secrets: never commit
+.env
+config/app.env
+.secrets/
+.state/
+*.log
